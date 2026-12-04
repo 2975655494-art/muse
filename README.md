@@ -26,7 +26,8 @@
 - [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐342k：可以自己部署的免费软件清单
 - [awesome-python](https://github.com/vinta/awesome-python) ⭐338k：Python 框架、库和工具精选
 - [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) ⭐191k：终端 zsh 配置框架，300+ 插件、150+ 主题
+- [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ⭐98k：开源 PDF 全能工具箱，Word、图片转 PDF，PDF 转 Word、合并拆分压缩 OCR 都能做
 
 ---
 
-由 Indra 搜集整理，第一批 2026-12-03，第二批 2026-12-04，共 16 个项目。
+由 Indra 搜集整理，第一批 2026-12-03，第二批 2026-12-04，共 17 个项目。
