@@ -11,6 +11,8 @@
 - [coding-interview-university](https://github.com/jwasham/coding-interview-university) ⭐365k：一份完整的计算机自学计划
 - [project-based-learning](https://github.com/practical-tutorials/project-based-learning) ⭐291k：按语言分类的实战教程合集，跟着做完一个真实项目
 - [computer-science](https://github.com/ossu/computer-science) ⭐212k：免费的计算机本科自学路径，名校课程按顺序排好
+- [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) ⭐197k：JS 实现的经典算法与数据结构，带讲解和测试，边读边练
+- [hello-algo](https://github.com/krahets/hello-algo) ⭐133k：动画图解的数据结构与算法入门，中文友好，适合从零开始
 - [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) ⭐124k：微软 21 课生成式 AI 入门，从提示词到 RAG、微调和智能体
 - [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) ⭐109k：从零手写一个类 GPT 大模型，分词、预训练到微调全走一遍
 
@@ -18,6 +20,8 @@
 
 - [system-design-primer](https://github.com/donnemartin/system-design-primer) ⭐380k：大型系统设计入门，附 Anki 记忆卡
 - [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) ⭐263k：系统、运维、安全方向的手册、速查表和工具大合集
+- [CS-Notes](https://github.com/CyC2018/CS-Notes) ⭐187k：中文计算机基础笔记合集，操作系统、网络、数据库、算法全覆盖，面试复习利器
+- [tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) ⭐144k：技术面试全流程手册，从简历、刷题到系统设计与行为面试
 
 ## 资源清单
 
@@ -26,8 +30,10 @@
 - [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐342k：可以自己部署的免费软件清单
 - [awesome-python](https://github.com/vinta/awesome-python) ⭐338k：Python 框架、库和工具精选
 - [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) ⭐191k：终端 zsh 配置框架，300+ 插件、150+ 主题
+- [gitignore](https://github.com/github/gitignore) ⭐177k：GitHub 官方的 .gitignore 模板合集，各语言项目开箱即用
+- [free-for-dev](https://github.com/ripienaar/free-for-dev) ⭐145k：开发者免费套餐大全，云服务、API、工具的免费额度一站查
 - [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ⭐98k：开源 PDF 全能工具箱，Word、图片转 PDF，PDF 转 Word、合并拆分压缩 OCR 都能做
 
 ---
 
-由 Indra 搜集整理，第一批 2026-12-03，第二批 2026-12-04，共 17 个项目。
+由 Indra 搜集整理，第一批 2026-12-03，第二批 2026-12-04，第三批 2026-12-11，共 23 个项目。
